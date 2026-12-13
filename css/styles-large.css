@@ -1,0 +1,36 @@
+
+.container {
+    max-width: 680px;
+    margin: 12vh auto 0;
+    padding: 0 24px;
+}
+
+header {
+    margin-bottom: 70px;
+}
+
+.name {
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 72px;
+    letter-spacing: -3px;
+}
+
+header p {
+    max-width: 430px;
+}
+
+main {
+    margin-left: 12px;
+    max-width: 450px;
+}
+
+main h2 {
+    font-size: 22px;
+}
+
+footer {
+    margin-top: 100px;
+}

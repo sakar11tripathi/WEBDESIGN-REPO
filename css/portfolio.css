@@ -1,0 +1,183 @@
+/* Smooth scrolling and box sizing */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom text highlight color */
+::selection {
+  background-color: #D97706;
+  color: #FFFFFF;
+}
+
+/* Base typography and colors */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #F8FAFC;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Oswald', sans-serif;
+  margin-top: 0;
+  letter-spacing: 0.5px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Full-width striped sections */
+.light-section {
+  background-color: #F8FAFC;
+  color: #1E293B;
+  padding: 40px 20px;
+}
+
+.dark-section {
+  background-color: #0F172A;
+  color: #F1F5F9;
+  padding: 40px 20px;
+}
+
+.content-wrap {
+  width: 100%;
+}
+
+/* Clearfix helper for floated blocks */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Navigation links */
+nav {
+  margin-bottom: 24px;
+}
+
+nav a {
+  color: #0F172A;
+  text-decoration: none;
+  font-weight: 700;
+  margin-right: 18px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a:focus {
+  color: #D97706;
+  border-bottom: 2px solid #D97706;
+  outline: none;
+}
+
+/* Main photo rows (Mobile: stacked vertically) */
+.photo-block {
+  margin-bottom: 35px;
+}
+
+.photo-frame {
+  position: relative;
+  margin: 0 0 15px 0;
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #D97706;
+  color: #FFFFFF;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.photo-info h3 {
+  color: #FBBF24;
+  margin-bottom: 8px;
+}
+
+/* Extra gallery cards (Mobile: 1 per row) */
+.extra-card {
+  margin: 0 0 20px 0;
+  background-color: #FFFFFF;
+  padding: 10px;
+  border: 1px solid #CBD5E1;
+}
+
+.extra-card figcaption {
+  margin-top: 8px;
+  font-weight: 700;
+  text-align: center;
+  color: #0F172A;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  border-top: 1px solid #334155;
+}
+
+/* Fixed bottom-right back-to-top button */
+.back-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  text-align: center;
+  background-color: #D97706;
+  color: #FFFFFF;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.back-top:hover,
+.back-top:focus {
+  background-color: #B45309;
+  outline: 3px solid #FBBF24;
+}
+
+/* Breakpoint 1: Medium screens (2 extra photos side-by-side) */
+@media (min-width: 650px) {
+  .extra-card {
+    float: left;
+    width: 48%;
+    margin: 0 1% 20px 1%;
+  }
+}
+
+/* Breakpoint 2: Large screens (Centered wrapper, alternating floats, 3 extra photos side-by-side) */
+@media (min-width: 960px) {
+  .content-wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .left-item {
+    float: left;
+    width: 48%;
+    margin-bottom: 0;
+  }
+
+  .right-item {
+    float: right;
+    width: 48%;
+  }
+
+  .extra-card {
+    float: left;
+    width: 31.33%;
+    margin: 0 1% 20px 1%;
+  }
+}

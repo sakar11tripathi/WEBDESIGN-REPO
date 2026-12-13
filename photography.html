@@ -3,69 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sakar Tripathi | Photography</title>
+  <title>Photography | Sakar Tripathi</title>
   <link rel="icon" type="image/x-icon" href="/images/branding/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body id="top">
-  <header>
-    <h1>
-      <svg width="32" height="32" viewBox="0 0 100 100">
-        <polygon points="10,90 50,10 90,90" fill="#0F172A" />
-        <polygon points="50,90 90,90 70,50" fill="#F97316" />
-      </svg>
-      My photography journey
-    </h1>
-    <p>These three images help me capture repetition and patterns, symmetry, and leading lines.</p>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="photography.html">Photography</a></li>
-        <li><a href="case.html">Case</a></li>
-      </ul>
-    </nav>
+
+  <!-- Light Header Section -->
+  <header class="light-section">
+    <div class="content-wrap">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="photography.html">Photography</a>
+        <a href="case.html">Case</a>
+      </nav>
+      <h1>Photography Journey</h1>
+      <p>A collection of my composition exercises focusing on patterns, symmetry, and leading lines.</p>
+    </div>
   </header>
 
   <main>
-    <article>
-      <h2>My process</h2>
-      <ol>
-        <li>I choose one composition technique before taking photos.</li>
-        <li>I test several positions and viewpoints.</li>
-        <li>I select and optimise the sharpest image for the web.</li>
-      </ol>
-      <p>You can also check the <a href="index.html#photo-preview">photography preview on my homepage</a>.</p>
-    </article>
+    <!-- Dark Striped Section: 3 Main Photos (Alternating Left/Right on Large Screens) -->
+    <section class="dark-section">
+      <div class="content-wrap">
+        <h2>Core Composition Studies</h2>
 
-    <article>
-      <h2>Repetition and patterns</h2>
-      <figure>
-        <img src="images/photography/pattern.jpg" alt="Façade with repeating geometric windows">
-        <figcaption>Repeated windows create a rhythm across the facade. Photograph via <a href="https://www.pexels.com">Pexels</a>.</figcaption>
-      </figure>
-      <p>The repetitive structure and angled perspective creates a firm pattern. Light and shadow help make the repetition easier to detect.</p>
-    </article>
+        <!-- Photo 1: Image Left, Text Right -->
+        <article class="photo-block clearfix">
+          <figure class="photo-frame left-item">
+            <img src="images/photography/photo1.jpg" alt="Geometric windows on a modern building facade">
+            <figcaption class="tag">01 / Patterns</figcaption>
+          </figure>
+          <div class="photo-info right-item">
+            <h3>Repetition and Patterns</h3>
+            <p>Looking upward at this building reveals a steady rhythm of repeating windows. The angled lines and sharp contrast between light and shadow turn a simple wall into an organized grid.</p>
+          </div>
+        </article>
 
-    <article>
-      <h2>Symmetry</h2>
-      <figure>
-        <img src="images/photography/symmetry.jpg" alt="Symmetrical tunnel perspective">
-        <figcaption>Symmetrical perspective creating balance across both sides. Photograph via <a href="https://www.pexels.com">Pexels</a>.</figcaption>
-      </figure>
-      <p>A centered subject aligns directly in the middle of the frame, generating an exact balance between the left and right sides.</p>
-    </article>
+        <!-- Photo 2: Image Right, Text Left -->
+        <article class="photo-block clearfix">
+          <figure class="photo-frame right-item">
+            <img src="images/photography/photo2.jpg" alt="Symmetrical bridge cables stretching into the sky">
+            <figcaption class="tag">02 / Symmetry</figcaption>
+          </figure>
+          <div class="photo-info left-item">
+            <h3>Symmetry</h3>
+            <p>Placing the central pillar directly down the middle creates a balanced mirror effect. The bright sky on one side contrasts cleanly against the dark shadows on the other.</p>
+          </div>
+        </article>
 
-    <article>
-      <h2>Leading lines</h2>
-      <figure>
-        <img src="images/photography/lines.jpg" alt="Pathway with receding railings leading toward the horizon">
-        <figcaption>Pathways and railing lines draw the eye forward. Photograph via <a href="https://www.pexels.com">Pexels</a>.</figcaption>
-      </figure>
-      <p>Parallel lines converging toward a vanishing point guide the viewer naturally across the composition.</p>
-    </article>
+        <!-- Photo 3: Image Left, Text Right -->
+        <article class="photo-block clearfix">
+          <figure class="photo-frame left-item">
+            <img src="images/photography/photo3.jpg" alt="Black and white staircase leading upward">
+            <figcaption class="tag">03 / Leading Lines</figcaption>
+          </figure>
+          <div class="photo-info right-item">
+            <h3>Leading Lines</h3>
+            <p>The concrete steps and center handrail act as natural pointers that pull the viewer's eye straight up toward the person standing at the top of the stairs.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Light Striped Section: 3 Additional Photos -->
+    <section class="light-section">
+      <div class="content-wrap">
+        <h2>Extra Shots</h2>
+        <p>Three additional frames exploring everyday geometry and natural light.</p>
+
+        <div class="extra-gallery clearfix">
+          <figure class="extra-card">
+            <img src="images/photography/extra1.jpg" alt="Extra street architecture shot">
+            <figcaption>Morning Shadows</figcaption>
+          </figure>
+          <figure class="extra-card">
+            <img src="images/photography/extra2.jpg" alt="Extra minimalist framing shot">
+            <figcaption>Clean Angles</figcaption>
+          </figure>
+          <figure class="extra-card">
+            <img src="images/photography/extra3.jpg" alt="Extra perspective study shot">
+            <figcaption>Urban Perspective</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026&ndash;2027 Sakar Tripathi. The texts on this page are AI generated. <a href="#top">Back to the top</a></p>
+  <!-- Dark Footer Section -->
+  <footer class="dark-section">
+    <div class="content-wrap">
+      <p>&copy; 2026&ndash;2027 Sakar Tripathi</p>
+    </div>
   </footer>
+
+  <!-- Fixed Back-to-Top Button -->
+  <a href="#top" class="back-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
 </body>
 </html>

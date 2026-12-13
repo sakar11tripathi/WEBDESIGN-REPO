@@ -1,0 +1,270 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #F8FAFC;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Oswald', sans-serif;
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* alternating light and dark bands */
+.light-band {
+  background-color: #F8FAFC;
+  color: #1E293B;
+  padding: 36px 20px;
+}
+
+.dark-band {
+  background-color: #0F172A;
+  color: #F1F5F9;
+  padding: 36px 20px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* header and navigation */
+.header-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.logo-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: #0F172A;
+  text-decoration: none;
+  font-weight: 700;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+  color: #D97706;
+  border-bottom: 2px solid #D97706;
+}
+
+.summary-card {
+  background-color: #FFFFFF;
+  border-left: 4px solid #D97706;
+  padding: 18px;
+}
+
+/* first direction section */
+.direction-row {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.direction-img {
+  margin: 0;
+  background-color: #1E293B;
+  padding: 12px;
+}
+
+.direction-img figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #CBD5E1;
+}
+
+.direction-img a {
+  color: #FBBF24;
+}
+
+.values-list {
+  margin: 14px 0 0 0;
+  padding: 0;
+}
+
+.values-list dt {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  color: #FBBF24;
+  margin-top: 12px;
+}
+
+.values-list dd {
+  margin: 4px 0 0 0;
+}
+
+/* process steps */
+.steps-row {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  margin: 18px 0 0 0;
+  padding: 0;
+}
+
+.step-box {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-top: 4px solid #D97706;
+  padding: 18px;
+}
+
+.step-label {
+  display: inline-block;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  font-family: 'Oswald', sans-serif;
+  padding: 2px 10px;
+  margin-bottom: 8px;
+}
+
+/* social post download box */
+.social-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  background-color: #1E293B;
+  padding: 18px;
+  margin-bottom: 28px;
+}
+
+.poster-download {
+  display: inline-block;
+  border: 2px solid #D97706;
+  padding: 6px;
+  background-color: #0F172A;
+  text-decoration: none;
+  color: #FBBF24;
+  font-weight: 700;
+  text-align: center;
+}
+
+.poster-download span {
+  display: block;
+  padding-top: 6px;
+  font-size: 0.9rem;
+}
+
+/* table */
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1E293B;
+  color: #F1F5F9;
+}
+
+caption {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+  text-align: left;
+  color: #FBBF24;
+}
+
+th, td {
+  padding: 12px 14px;
+  border: 1px solid #334155;
+  text-align: left;
+}
+
+th {
+  background-color: #D97706;
+  color: #FFFFFF;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid #334155;
+}
+
+footer a {
+  color: #FBBF24;
+  font-weight: 700;
+}
+
+/* medium screens */
+@media (min-width: 650px) {
+  .header-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .steps-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .step-box {
+    flex: 1 1 250px;
+  }
+
+  .social-box {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .social-info {
+    flex: 1 1 auto;
+  }
+}
+
+/* large screens */
+@media (min-width: 960px) {
+  .direction-row {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .direction-img {
+    flex: 1 1 45%;
+    order: 2;
+  }
+
+  .direction-copy {
+    flex: 1 1 55%;
+    order: 1;
+  }
+
+  .step-box {
+    flex: 1 1 0;
+  }
+}

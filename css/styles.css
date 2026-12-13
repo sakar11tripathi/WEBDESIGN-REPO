@@ -1,0 +1,119 @@
+
+* {
+    box-sizing: border-box;
+}
+
+::selection {
+    background: #e5e5e5;
+    color: #222;
+}
+
+body {
+    margin: 0;
+    padding: 40px 24px;
+    background: #faf9f6;
+    color: #252525;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 680px;
+    margin: 10vh auto 0;
+}
+
+header {
+    margin-bottom: 70px;
+}
+
+.name {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: clamp(42px, 8vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin: 0 0 25px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 17px;
+    max-width: 430px;
+    color: #555;
+    margin: 0;
+}
+
+main {
+    margin-left: 12px;
+    max-width: 450px;
+}
+
+.number {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+main h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+main p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+main a {
+    color: #252525;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+    font-size: 15px;
+}
+
+main a:hover {
+    color: #777;
+}
+
+main a:focus-visible {
+    outline: 2px solid #252525;
+    outline-offset: 5px;
+}
+
+footer {
+    margin-top: 100px;
+    font-size: 13px;
+    color: #999;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 30px 22px;
+    }
+
+    .container {
+        margin-top: 7vh;
+    }
+
+    header {
+        margin-bottom: 55px;
+    }
+
+    header h1 {
+        letter-spacing: -2px;
+    }
+
+    main {
+        margin-left: 4px;
+    }
+
+    footer {
+        margin-top: 75px;
+    }
+}
